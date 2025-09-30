@@ -1,0 +1,80 @@
+=== Обучение RNN ===
+Эпоха [10/50], Потеря: 2.3722
+Эпоха [20/50], Потеря: 1.0754
+Эпоха [30/50], Потеря: 0.8546
+Эпоха [40/50], Потеря: 0.8044
+Эпоха [50/50], Потеря: 0.7853
+Время обучения RNN: 3.31 секунд
+
+=== Обучение Transformer ===
+C:\Users\Administaror\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\nn\functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  warnings.warn(
+Эпоха [10/50], Потеря: 1.1109
+Эпоха [20/50], Потеря: 0.3682
+Эпоха [30/50], Потеря: 0.1381
+Эпоха [40/50], Потеря: 0.0767
+Эпоха [50/50], Потеря: 0.7853
+Время обучения RNN: 3.31 секунд
+
+=== Обучение Transformer ===
+C:\Users\Administaror\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\nn\functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  warnings.warn(
+Эпоха [10/50], Потеря: 1.1109
+Эпоха [20/50], Потеря: 0.3682
+Эпоха [30/50], Потеря: 0.1381
+Эпоха [40/50], Потеря: 0.0767
+=== Обучение Transformer ===
+C:\Users\Administaror\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\nn\functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  warnings.warn(
+Эпоха [10/50], Потеря: 1.1109
+Эпоха [20/50], Потеря: 0.3682
+Эпоха [30/50], Потеря: 0.1381
+Эпоха [40/50], Потеря: 0.0767
+-packages\Python311\site-packages\torch\nn\functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  warnings.warn(
+Эпоха [10/50], Потеря: 1.1109
+Эпоха [20/50], Потеря: 0.3682
+Эпоха [30/50], Потеря: 0.1381
+Эпоха [40/50], Потеря: 0.0767
+Эпоха [10/50], Потеря: 1.1109
+Эпоха [20/50], Потеря: 0.3682
+Эпоха [30/50], Потеря: 0.1381
+Эпоха [40/50], Потеря: 0.0767
+Эпоха [30/50], Потеря: 0.1381
+Эпоха [40/50], Потеря: 0.0767
+Эпоха [50/50], Потеря: 0.0518
+Время обучения Transformer: 8.59 секунд
+
+=== Сравнение результатов ===
+Исходное: 'i am late'
+RNN: 'je suis en retard'
+Transformer: 'je suis en retard'
+---
+Время обучения Transformer: 8.59 секунд
+
+=== Сравнение результатов ===
+Исходное: 'i am late'
+RNN: 'je suis en retard'
+Transformer: 'je suis en retard'
+---
+=== Сравнение результатов ===
+Исходное: 'i am late'
+RNN: 'je suis en retard'
+Transformer: 'je suis en retard'
+---
+RNN: 'je suis en retard'
+Transformer: 'je suis en retard'
+---
+---
+Исходное: 'he is tall'
+RNN: 'il est grand'
+Transformer: 'il est grand'
+---
+Исходное: 'the cat sits'
+RNN: 'le chat est assis'
+Transformer: 'le chat est assis'
+---
+
+=== Сравнение времени обучения ===
+RNN: 3.31 секунд
+Transformer: 8.59 секунд

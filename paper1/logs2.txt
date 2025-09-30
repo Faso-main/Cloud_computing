@@ -1,0 +1,168 @@
+PS C:\IT\Py\CC> & C:/Users/Administaror/AppData/Local/Microsoft/WindowsApps/python3.11.exe c:/IT/Py/CC/paper1/RNN.py
+C:\Users\Administaror\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\nn\modules\transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  warnings.warn(
+
+=== Обучение RNN ===
+Эпоха [10/50], Потеря: 2.3722
+Эпоха [20/50], Потеря: 1.0754
+Эпоха [30/50], Потеря: 0.8546
+Эпоха [40/50], Потеря: 0.8044
+Эпоха [50/50], Потеря: 0.7853
+Время обучения RNN: 3.18 секунд
+
+=== Обучение Transformer ===
+C:\Users\Administaror\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\nn\functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  warnings.warn(
+Эпоха [10/50], Потеря: 1.1109
+Эпоха [20/50], Потеря: 0.3682
+Эпоха [30/50], Потеря: 0.1381
+Эпоха [40/50], Потеря: 0.0767
+Эпоха [50/50], Потеря: 0.0518
+Время обучения Transformer: 8.30 секунд
+
+=== Сравнение результатов ===
+Исходное: 'i am late'
+RNN: 'je suis en retard'
+Transformer: 'je suis en retard'
+---
+Исходное: 'he is tall'
+RNN: 'il est grand'
+Transformer: 'il est grand'
+---
+Исходное: 'the cat sits'
+RNN: 'le chat est assis'
+Transformer: 'le chat est assis'
+---
+
+=== Сравнение времени обучения ===
+RNN: 3.18 секунд
+Transformer: 8.30 секунд
+Начинаем оценку качества моделей...
+
+=== Оценка RNN с помощью BLEU ===
+Исходное: 'i am late'
+Ожидаемый: 'je suis en retard'
+Полученный: 'je suis en retard'
+BLEU: 1.0000
+---
+Исходное: 'he is tall'
+Ожидаемый: 'il est grand'
+Полученный: 'il est grand'
+BLEU: 0.5757
+---
+Исходное: 'she is smart'
+Ожидаемый: 'elle est intelligente'
+Полученный: 'elle est intelligente'
+BLEU: 0.5757
+---
+Исходное: 'we are happy'
+Ожидаемый: 'nous sommes heureux'
+Полученный: 'nous sommes heureux'
+BLEU: 0.5757
+---
+Исходное: 'they are here'
+Ожидаемый: 'ils sont ici'
+Полученный: 'ils sont ici'
+BLEU: 0.5757
+---
+Средний BLEU score для RNN: 0.6606
+
+=== Оценка Transformer с помощью BLEU ===
+C:\Users\Administaror\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\nn\functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  warnings.warn(
+Исходное: 'i am late'
+Ожидаемый: 'je suis en retard'
+Полученный: 'je suis en retard'
+BLEU: 1.0000
+---
+Исходное: 'he is tall'
+Ожидаемый: 'il est grand'
+Полученный: 'il est grand'
+BLEU: 0.5757
+---
+Исходное: 'she is smart'
+Ожидаемый: 'elle est intelligente'
+Полученный: 'elle est intelligente'
+BLEU: 0.5757
+---
+Исходное: 'we are happy'
+Ожидаемый: 'nous sommes heureux'
+Полученный: 'nous sommes heureux'
+BLEU: 0.5757
+---
+Исходное: 'they are here'
+Ожидаемый: 'ils sont ici'
+Полученный: 'ils sont ici'
+BLEU: 0.5757
+---
+Средний BLEU score для Transformer: 0.6606
+
+=== Комплексная оценка RNN ===
+Исходное: 'i am late'
+Ожидаемый: 'je suis en retard'
+Полученный: 'je suis en retard'
+BLEU: 1.0000, Word Accuracy: 1.0000, Exact Match: 1
+---
+Исходное: 'he is tall'
+Ожидаемый: 'il est grand'
+Полученный: 'il est grand'
+BLEU: 0.5757, Word Accuracy: 1.0000, Exact Match: 1
+---
+Исходное: 'she is smart'
+Ожидаемый: 'elle est intelligente'
+Полученный: 'elle est intelligente'
+BLEU: 0.5757, Word Accuracy: 1.0000, Exact Match: 1
+---
+Исходное: 'we are happy'
+Ожидаемый: 'nous sommes heureux'
+Полученный: 'nous sommes heureux'
+BLEU: 0.5757, Word Accuracy: 1.0000, Exact Match: 1
+---
+Исходное: 'they are here'
+Ожидаемый: 'ils sont ici'
+Полученный: 'ils sont ici'
+BLEU: 0.5757, Word Accuracy: 1.0000, Exact Match: 1
+---
+
+=== Комплексная оценка Transformer ===
+Исходное: 'i am late'
+Ожидаемый: 'je suis en retard'
+Полученный: 'je suis en retard'
+BLEU: 1.0000, Word Accuracy: 1.0000, Exact Match: 1
+---
+Исходное: 'he is tall'
+Ожидаемый: 'il est grand'
+Полученный: 'il est grand'
+BLEU: 0.5757, Word Accuracy: 1.0000, Exact Match: 1
+---
+Исходное: 'she is smart'
+Ожидаемый: 'elle est intelligente'
+Полученный: 'elle est intelligente'
+BLEU: 0.5757, Word Accuracy: 1.0000, Exact Match: 1
+---
+Исходное: 'we are happy'
+Ожидаемый: 'nous sommes heureux'
+Полученный: 'nous sommes heureux'
+BLEU: 0.5757, Word Accuracy: 1.0000, Exact Match: 1
+---
+Исходное: 'they are here'
+Ожидаемый: 'ils sont ici'
+Полученный: 'ils sont ici'
+BLEU: 0.5757, Word Accuracy: 1.0000, Exact Match: 1
+---
+
+=== ИТОГОВОЕ СРАВНЕНИЕ ===
+         Model       BLEU Score    Word Accuracy Exact Match Rate     Length Ratio
+0          RNN  0.6606 ± 0.1697  1.0000 ± 0.0000           1.0000  1.0000 ± 0.0000
+1  Transformer  0.6606 ± 0.1697  1.0000 ± 0.0000           1.0000  1.0000 ± 0.0000
+
+=== СРАВНЕНИЕ ВРЕМЕНИ ОБУЧЕНИЯ ===
+RNN: 3.18 секунд
+Transformer: 8.30 секунд
+Отношение скорости: 0.38x
+
+=== ВЫЧИСЛЕНИЕ ПЕРПЛЕКСИИ ===
+Перплексия RNN: 2.1850
+C:\Users\Administaror\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\nn\functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  warnings.warn(
+Перплексия Transformer: 1.0290
